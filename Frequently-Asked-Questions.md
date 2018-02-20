@@ -1,4 +1,5 @@
-<details><summary>How do I get the current time?</summary>
+<details>
+<summary>How do I get the current time?</summary>
 <p>
 Just like in real life, if you want to know what time it is, you need a clock.
 
@@ -17,13 +18,15 @@ let now = clock.thisInstant() // value is an "Instant" and has no defined compon
 </p>
 </details>
 
-<details><summary>What is an "Instant"?</summary>
+<details>
+<summary>What is an "Instant"?</summary>
 <p>
 An `Instant` represents a single point in time that exists independently of any calendaring system. When understanding `Instants`, it's helpful to think about telephones. If you're in New York City and you call your friend in Tokyo, then you're both talking at the same `Instant`, even though for one of you it might be morning, and for the other it might be evening.
 </p>
 </details>
 
-<details><summary>Why are there so many types in Chronology?</summary>
+<details>
+<summary>Why are there so many types in Chronology?</summary>
 <p>
 There are a _lot_ of types in Chronology. There are dozens of concrete `struct` types (`Era`, `Year`, `YearMonth`, `YearMonthDay`, `YearMonthDayHour`, ...) and accompanying protocols.
 
