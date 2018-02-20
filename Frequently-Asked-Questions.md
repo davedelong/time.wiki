@@ -1,4 +1,4 @@
-<details><summary></summary>
+<details><summary>How do I get the current time?</summary>
 <p>Just like in real life, if you want to know what time it is, you need a clock.
 
 Chronology provides a `Clock` object that has a notion of what "now" is. You can create as many clocks as you want, but by default you're _probably_ going to want `Clock.system`. The system clock will return values that match what's shown in your device's status/menu bar.
