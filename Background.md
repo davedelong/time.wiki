@@ -1,0 +1,5 @@
+Chronology was born out of the realization that, despite their power and flexibility, the Date and Time APIs in Foundation are fundamentally flawed and error-prone.
+
+Date and Time calculations are notoriously difficult to do correctly, and are a major source of subtle bugs in apps and libraries. A proper implementation usually requires a deep understanding of the many nuances around calendars and regional expectations of how calendar values progress. While such knowledge is interesting, it is also impractical to expect every developer to understand the subtle difference between "the day of the month numbered '1'" and "the first day of the month". Those are semantically distinct concepts and are computed in different ways.
+
+Thus, Chronology was born out of an attempt to simplify the date and time code of apps, and to allow developers to *not care* about the intricacies of intercalated values, skipped values, DST rules, etc.
