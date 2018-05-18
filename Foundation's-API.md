@@ -2,7 +2,7 @@ Foundation has an extremely powerful date and time API that manifests via `Calen
 
 On the surface, the simple API seems incredibly appealing: three classes implies there's not much to understand. Unfortunately, the minimal API leads to a large amount of ambiguity and incorrect usage.
 
-## Calendar values are not instants
+## Calendar values are not instantaneous
 
 In this author's opinion, the largest error in the Foundation API is the use of `Date` to describe calendar values. Based on its implementation (a `TimeInterval` offset from a known epoch), we realize that `Date` is technically an instantaneous point on the universe's temporal dimension.
 
