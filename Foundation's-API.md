@@ -10,6 +10,12 @@ Unfortunately, *no calendar actually wants a value like that*. No calendar value
 
 In short, calendar values are *never* points in time. Calendar values are *ranges* that contain these instantaneous points. However, Foundation does not have a way to describe and manipulate calendar values in this way, even though this is how we think of them.
 
+## `Date` is poorly named
+
+A common refrain among experienced calendar coders is that "`Date` is an instantaneous point in time". As previously stated, it is a point on the temporal axis. However, because it is called a "date", we often get confused and think it represents a calendar value (such as a day, month, year, or even a nanosecond). This leads to inexperienced developers doing terrible things like manually adding and subtracting timezone offsets in order to "convert" a date from one timezone to another.
+
+`Date` should be called something like `Moment` or `Instant` (Chronology opts for the latter). By avoiding calendar nomenclature ("date"), we avoid the confusion that an `Instant` has anything to do with whatever systems humans have invented to artificially segment the flow of time.
+
 ## `DateComponents` is ambiguous
 
 `DateComponents` is basically a bucket to store an `Int` value correlated to a known calendar unit. However, its functionality is overloaded and leads to ambiguity.
