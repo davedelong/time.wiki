@@ -48,10 +48,3 @@
 - Where does Linux support fall in all of this?
 
 - Is there a distinction between a floating calendar and an anchored calendar? For example, in the floating Gregorian calendar, February always has 28 days, and there are 365 days in a year.
-
-## Observations
-
-- `NSDate` is mis-named. It should be `Instant` or `Moment`
-
-- `NSDateComponents` is over-loaded
-	- As a simple example, there is a *major* semantic difference between "March" and the interval "3 months", yet the are represented via identical `NSDateComponents`.
