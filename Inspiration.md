@@ -54,4 +54,10 @@ There are myriads of date/time convenience methods available on Github. *Chronol
   - Formating temporal objects into human-readable forms
   - Probably not necessary, since the Foundation-provided formatters are excellent in-and-of themselves
 
+## Recurrence, Parsing, etc
+
+- https://github.com/seejohnrun/ice_cube
+- https://www.martinfowler.com/eaaDev/timeNarrative.html
+- https://github.com/mojombo/chronic
+
 (Other suggested repos are welcomed via pull requests)
